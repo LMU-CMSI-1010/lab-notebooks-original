@@ -8,14 +8,14 @@ Hi! This repository stores “original” versions of our course’s lab noteboo
 [Google Colaboratory](http://colab.research.google.com/) (or just Google Colab for short) is our course’s chosen mechanism for running Python [Jupyter notebooks](https://jupyter.org). Notebooks provide a way to learn about and interact with Python code, without worrying about the operational details involved with computer programming. (you’ll get enough of those in the other assignments!)
 
 In order to work with the notebooks that we will share with you, you will need a Google account to follow these instructions successfully (you don’t need to tell us what it is—your Google Drive will serve as your workspace).
-<!--2. A GitHub account (sign up at [github.com](https://github.com/))
-3. Your _lab-notebooks_ repository for the course—click on this link to set it up: [https://classroom.github.com/a/Pm6rRywK](https://classroom.github.com/a/Pm6rRywK)-->
+2. A GitHub account (sign up at [github.com](https://github.com/))
+3. Your _lab-notebooks_ repository for the course which you will set up as an assignment on PostCommit
 
 **Important:** Make sure to activate popup windows for colab.research.google.com—it needs those to occasionally ask your permission to access GitHub
 
 ## Workflow
 
-<!--### Overview
+### Overview
 The notebooks that we provide are “final copies” that can’t be modified—that way you can get back to them fresh at any time.
 * To make changes to them, you will make a copy of the notebook in Google Drive
 * To submit your notebook, place a copy of your worked-on notebook in the _1010-lab-notebooks_ repository on GitHub
@@ -23,14 +23,12 @@ The notebooks that we provide are “final copies” that can’t be modified—
 
 ### Details-->
 1. Click on our shared notebook link to open it in Colab
-2. From the Colab menu, choose _File > Save a copy in Drive_ to create your own _private copy_ of the notebook
-3. Work on your copy of the notebook as needed. Be sure to File -> Save often. You can always find your latest changes in My Drive -> Colab Notebooks.
-4. Your notebook will be graded in class on the day it is due
-<!--5. When you are ready to submit the notebook, first choose _Edit > Clear all outputs_ to reset all of the notebook’s code blocks
-6. Choose _File > Save a copy in GitHub_ to create your _submitted copy_ of the notebook
-7. Make sure to set your _LMU-CMSI-1010/lab-notebooks-YOURID_ Repository as the destination of the file to save
-8. Choose `main` as the Branch into which to save
-9. Provide a _Commit message_—describe what’s different in your version of the notebook
+2. Click on the blue text in the upper left of your notebook near the filename that says "Save in GitHub to keep changes" to create your own _private copy_ of the notebook
+3. Make sure to set your _LMU-CMSI-1010/lab-notebooks-YOURID_ Repository as the destination of the file to save
+4. Choose `main` as the Branch into which to save
+5. Provide a _Commit message_—describe what’s different in your version of the notebook
+6. Work on your copy of the notebook as needed. Be sure to save often. You can always find your latest changes in your lab notebooks assignment on PostCommit.
+7. Your notebook will be graded in class on the day it is due
 
 You may repeat the last four steps as frequently as needed in case you want to revise your GitHub copy. Do your work on the _Google Drive copy_ but submit as needed to GitHub.
 
